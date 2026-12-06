@@ -70,7 +70,6 @@ impl ByondValue {
                 return Err(Error::UnableToCreateString(c_str));
             }
 
-            byond().ByondValue_IncRef(&value);
             Ok(Self(value))
         }
     }
